@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Est-ce que tu m'aimes Lyrics</title>
+    <style>
+        body {
+            background-color: #1d1f21;
+            color: #fff;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .lyrics-container {
+            position: absolute;
+            top: 20%;  /* Start a bit lower */
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 24px;
+            line-height: 1.5;
+            max-width: 80%;
+            opacity: 1;
+            text-align: center;
+        }
+
+        .lyric {
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            margin-bottom: 20px; /* Adds space between the lyrics */
+        }
+
+        .audio-player {
+            position: fixed;
+            bottom: 20px;
+            width: 80%;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Cyberpunk Button */
+        .cyberpunk-button {
+            background: linear-gradient(45deg, #ff00ff, #00ffff);
+            color: #fff;
+            font-size: 1.5rem;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(255, 0, 255, 0.8), 0 0 30px rgba(0, 255, 255, 0.8);
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease-in-out;
+            text-decoration: none;
+        }
+
+        /* Hover and Active Effects for the Button */
+        .cyberpunk-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px rgba(255, 0, 255, 1), 0 0 50px rgba(0, 255, 255, 1);
+        }
+
+        .cyberpunk-button:active {
+            transform: scale(0.95);
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Est-ce que tu m'aimes Lyrics</h1>
+    <center><a href="Music.html" class="cyberpunk-button" target="_blank" style="position: absolute; left: 10px; top: 10px;">Go back</a></center>
+    <h2>Song by Maître Gims</h2>
+    <div class="lyrics-container" id="lyricsContainer">
+        
+        <div class="lyric" id="lyric1"> "J'ai retrouvé le sourire quand j'ai vu l'bout du tunnel"</div>
+        <div class="lyric" id="lyric2"> "Où nous mènera ce jeu du mâle et de la femelle?"</div>
+        <div class="lyric" id="lyric3"> "Du mâle et de la femelle"</div>
+        <div class="lyric" id="lyric4"> "On était tellement complices, on a brisé nos complexes"</div>
+        <div class="lyric" id="lyric5"> "Pour te faire comprendre, t'avais juste à lever le cil"</div>
+        <div class="lyric" id="lyric6"> "T'avais juste à lever le cil"</div>
+        <div class="lyric" id="lyric7"> "J'étais prêt à graver ton image à l'encre noire sous mes paupières"</div>
+        <div class="lyric" id="lyric8"> "Afin de te voir, même dans un sommeil éternel"</div>
+        <div class="lyric" id="lyric9"> "Même dans un sommeil éternel"</div>
+        <div class="lyric" id="lyric10"> "Même dans un sommeil éternel"</div>
+        <div class="lyric" id="lyric11"> "J'étais censé t'aimer mais j'ai vu l'averse"</div>
+        <div class="lyric" id="lyric12"> "J'ai cligné des yeux, tu n'étais plus la même"</div>
+        <div class="lyric" id="lyric13"> "Est-ce que je t'aime? J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric14"> "Est-ce que tu m'aimes? J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric15"> "J'étais censé t'aimer mais j'ai vu l'averse"</div>
+        <div class="lyric" id="lyric16"> "J'ai cligné des yeux, tu n'étais plus la même"</div>
+        <div class="lyric" id="lyric17"> "Est-ce que je t'aime? J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric18"> "Est-ce que tu m'aimes? J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric19"> "Pour t'éviter de souffrir, je n'avais plus qu'à te dire je t'aime"</div>
+        <div class="lyric" id="lyric20"> "Ça me fait mal de te faire mal, je n'ai jamais autant souffert"</div>
+        <div class="lyric" id="lyric21"> "Je n'ai jamais autant souffert"</div>
+        <div class="lyric" id="lyric22"> "Quand je t'ai mis la bague au doigt, j'me suis passé les bracelets"</div>
+        <div class="lyric" id="lyric23"> "Pendant ce temps, le temps passe, et je subis tes balivernes"</div>
+        <div class="lyric" id="lyric24"> "Et je subis tes balivernes"</div>
+        <div class="lyric" id="lyric25"> "J'étais prêt à graver ton image à l'encre noire sous mes paupières"</div>
+        <div class="lyric" id="lyric26"> "Afin de te voir, même dans un sommeil éternel"</div>
+        <div class="lyric" id="lyric27"> "Même dans un sommeil éternel"</div>
+        <div class="lyric" id="lyric28"> "Même dans un sommeil éternel"</div>
+        <div class="lyric" id="lyric29"> "J'étais censé t'aimer mais j'ai vu l'averse"</div>
+        <div class="lyric" id="lyric30"> "J'ai cligné des yeux, tu n'étais plus la même"</div>
+        <div class="lyric" id="lyric31"> "Est-ce que je t'aime? J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric32"> "Est-ce que tu m'aimes? J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric33"> "J'étais censé t'aimer mais j'ai vu l'averse"</div>
+        <div class="lyric" id="lyric34"> "J'ai cligné des yeux, tu n'étais plus la même"</div>
+        <div class="lyric" id="lyric35"> "Est-ce que je t'aime? J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric36"> "Est-ce que tu m'aimes? J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric37"> "J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric38"> "J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric39"> "Je m'suis fais mal en m'envolant"</div>
+        <div class="lyric" id="lyric40"> "Je n'avais pas vu le plafond de verre"</div>
+        <div class="lyric" id="lyric41"> "Tu me trouvais ennuyeux si je t'aimais à ta manière"</div>
+        <div class="lyric" id="lyric42"> "Si je t'aimais à ta manière"</div>
+        <div class="lyric" id="lyric43"> "Si je t'aimais à ta manière"</div>
+        <div class="lyric" id="lyric44"> "J'étais censé t'aimer mais j'ai vu l'averse"</div>
+        <div class="lyric" id="lyric45"> "J'ai cligné des yeux, tu n'étais plus la même"</div>
+        <div class="lyric" id="lyric46"> "Est-ce que je t'aime? J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric47"> "Est-ce que tu m'aimes? J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric48"> "J'étais censé t'aimer mais j'ai vu l'averse"</div>
+        <div class="lyric" id="lyric49"> "J'ai cligné des yeux, tu n'étais plus la même"</div>
+        <div class="lyric" id="lyric50"> "Est-ce que je t'aime? J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric51"> "Est-ce que tu m'aimes? J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric52"> "J'sais pas si je t'aime",</div>
+        <div class="lyric" id="lyric53"> "J'sais pas si je t'aime"</div>
+        <div class="lyric" id="lyric54"> "The End"</div>
+        <div class="lyric" id="lyric55"> "The End"</div>
+
+
+
+
+
+
+
+    </div>
+
+    <audio id="audioPlayer" class="audio-player" controls>
+        <source src="video/videoplayback (1).mp4" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script>
+        const lyrics = [
+            { time: 8, text: "J'ai retrouvé le sourire quand j'ai vu l'bout du tunnel" },
+            { time: 12, text: "Où nous mènera ce jeu du mâle et de la femelle?" },
+            { time: 18, text: "Du mâle et de la femelle" },
+            { time: 20, text: "On était tellement complices, on a brisé nos complexes" },
+            { time: 24, text: "Pour te faire comprendre, t'avais juste à lever le cil" },
+            { time: 30, text: "T'avais juste à lever le cil" },
+            { time: 32, text: "J'étais prêt à graver ton image à l'encre noire sous mes paupières" },
+            { time: 36, text: "Afin de te voir, même dans un sommeil éternel" },
+            { time: 42, text: "Même dans un sommeil éternel" },
+            { time: 46, text: "Même dans un sommeil éternel" },
+            { time: 48, text: "J'étais censé t'aimer mais j'ai vu l'averse" },
+            { time: 52, text: "J'ai cligné des yeux, tu n'étais plus la même" },
+            { time: 56, text: "Est-ce que je t'aime? J'sais pas si je t'aime" },
+            { time: 60, text: "Est-ce que tu m'aimes? J'sais pas si je t'aime" },
+            { time: 64, text: "J'étais censé t'aimer mais j'ai vu l'averse" },
+            { time: 69, text: "J'ai cligné des yeux, tu n'étais plus la même" },
+            { time: 72, text: "Est-ce que je t'aime? J'sais pas si je t'aime" },
+            { time: 77, text: "Est-ce que tu m'aimes? J'sais pas si je t'aime" },
+            { time: 80, text: "Pour t'éviter de souffrir, je n'avais plus qu'à te dire je t'aime" },
+            { time: 84, text: "Ça me fait mal de te faire mal, je n'ai jamais autant souffert" },
+            { time: 90, text: "Je n'ai jamais autant souffert" },
+            { time: 92, text: "Quand je t'ai mis la bague au doigt, j'me suis passé les bracelets" },
+            { time: 96, text: "Pendant ce temps, le temps passe, et je subis tes balivernes" },
+            { time: 102, text: "Et je subis tes balivernes" },
+            { time: 104, text: "J'étais prêt à graver ton image à l'encre noire sous mes paupières" },
+            { time: 109, text: "Afin de te voir, même dans un sommeil éternel" },
+            { time: 114, text: "Même dans un sommeil éternel" },
+            { time: 118, text: "Même dans un sommeil éternel" },
+            { time: 121, text: "J'étais censé t'aimer mais j'ai vu l'averse" },
+            { time: 125, text: "J'ai cligné des yeux, tu n'étais plus la même" },
+            { time: 128, text: "Est-ce que je t'aime? J'sais pas si je t'aime" },
+            { time: 132, text: "Est-ce que tu m'aimes? J'sais pas si je t'aime" },
+            { time: 137, text: "J'étais censé t'aimer mais j'ai vu l'averse" },
+            { time: 140, text: "J'ai cligné des yeux, tu n'étais plus la même" },
+            { time: 145, text: "Est-ce que je t'aime? J'sais pas si je t'aime" },
+            { time: 148, text: "Est-ce que tu m'aimes? J'sais pas si je t'aime" },
+            { time: 158, text: "J'sais pas si je t'aime" },
+            { time: 166, text: "J'sais pas si je t'aime" },
+            { time: 167, text: "Je m'suis fais mal en m'envolant" },
+            { time: 169, text: "Je n'avais pas vu le plafond de verre" },
+            { time: 171, text: "Tu me trouvais ennuyeux si je t'aimais à ta manière" },
+            { time: 177, text: "Si je t'aimais à ta manière" },
+            { time: 181, text: "Si je t'aimais à ta manière" },
+            { time: 185, text: "J'étais censé t'aimer mais j'ai vu l'averse"},
+            { time: 188, text: "J'ai cligné des yeux, tu n'étais plus la même" },
+            { time: 192, text: "Est-ce que je t'aime? J'sais pas si je t'aime" },
+            { time: 196, text: "Est-ce que tu m'aimes? J'sais pas si je t'aime" },
+            { time: 201, text: "J'étais censé t'aimer mais j'ai vu l'averse" },
+            { time: 205, text: "J'ai cligné des yeux, tu n'étais plus la même" },
+            { time: 208, text: "Est-ce que je t'aime? J'sais pas si je t'aime" },
+            { time: 212, text: "Est-ce que tu m'aimes? J'sais pas si je t'aime" },
+            { time: 222, text: "J'sais pas si je t'aime" },
+            { time: 230, text: "J'sais pas si je t'aime" },
+            { time: 230, text: "The End"},
+            { time: 230, text: "The End"}
+
+
+
+
+
+
+
+        ];
+
+        const lyricsContainer = document.getElementById('lyricsContainer');
+        const audioPlayer = document.getElementById('audioPlayer');
+
+        let currentLyricIndex = 0;
+        let cycleCount = 0;
+
+        // Function to show the lyrics
+        function displayLyric(index) {
+            if (index < lyrics.length) {
+                const lyricElement = document.getElementById('lyric' + (index + 1));
+                lyricElement.style.opacity = 1;
+
+                // Hide the lyric after 5 seconds (5000ms)
+                setTimeout(() => {
+                    lyricElement.style.opacity = 0;
+                }, 5000); // 5 seconds
+            }
+        }
+
+        // Sync lyrics with the song
+        function syncLyrics() {
+            const currentTime = audioPlayer.currentTime;
+
+            // Check if the current time matches the lyric time
+            if (currentLyricIndex < lyrics.length && currentTime >= lyrics[currentLyricIndex].time) {
+                displayLyric(currentLyricIndex);
+                currentLyricIndex++;
+            }
+
+            // Reset to the beginning after reaching halfway
+            if (currentLyricIndex >= lyrics.length && cycleCount < 1) {
+                cycleCount++;
+                currentLyricIndex = 0;  // Reset the index
+            }
+        }
+
+        // Add event listener for the audio player
+        audioPlayer.addEventListener('play', function () {
+            setInterval(syncLyrics, 100);
+        });
+    </script>
+</body>
+</html>

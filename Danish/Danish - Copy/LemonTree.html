@@ -1,0 +1,205 @@
+|<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lemon Tree Lyrics</title>
+    <style>
+        body {
+            background-color: #1d1f21;
+            color: #fff;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .lyrics-container {
+            position: absolute;
+            top: 20%;  /* Start a bit lower */
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 24px;
+            line-height: 1.5;
+            max-width: 80%;
+            opacity: 1;
+            text-align: center;
+        }
+
+        .lyric {
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            margin-bottom: 20px; /* Adds space between the lyrics */
+        }
+
+        .audio-player {
+            position: fixed;
+            bottom: 20px;
+            width: 80%;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Cyberpunk Button */
+        .cyberpunk-button {
+            background: linear-gradient(45deg, #ff00ff, #00ffff);
+            color: #fff;
+            font-size: 1.5rem;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(255, 0, 255, 0.8), 0 0 30px rgba(0, 255, 255, 0.8);
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease-in-out;
+            text-decoration: none;
+        }
+
+        /* Hover and Active Effects for the Button */
+        .cyberpunk-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px rgba(255, 0, 255, 1), 0 0 50px rgba(0, 255, 255, 1);
+        }
+
+        .cyberpunk-button:active {
+            transform: scale(0.95);
+        }
+
+    </style>
+</head>
+<body>
+    <h1>Lemon Tree Lyrics</h1>
+    <center><a href="Music.html" class="cyberpunk-button" target="_blank" style="position: absolute; left: 10px; top: 10px;">Go back</a></center>
+    <h2>Song by Gustixa</h2>
+    <div class="lyrics-container" id="lyricsContainer">
+        
+        <div class="lyric" id="lyric1"> "I turn myself up and down"</div>
+        <div class="lyric" id="lyric2"> "I'm turning, turning, turning, turning, turning around"</div>
+        <div class="lyric" id="lyric3"> "And all that I can see, just another lemon tree"</div>
+        <div class="lyric" id="lyric4"> "I wonder how"</div>
+        <div class="lyric" id="lyric5"> "I wonder why"</div>
+        <div class="lyric" id="lyric6"> "Yesterday you told me 'bout the blue blue sky"</div>
+        <div class="lyric" id="lyric7"> "And all that I can see, just a yellow lemon tree"</div>
+        <div class="lyric" id="lyric8"> "I'm turning my head up and down"</div>
+        <div class="lyric" id="lyric9"> "I'm turning, turning, turning, turning, turning around"</div>
+        <div class="lyric" id="lyric10"> "And all that I can see, just another lemon tree"</div>
+        <div class="lyric" id="lyric11"> "I wonder how"</div>
+        <div class="lyric" id="lyric12"> "I wonder why"</div>
+        <div class="lyric" id="lyric13"> "Yesterday you told me 'bout the blue blue sky"</div>
+        <div class="lyric" id="lyric14"> "And all that I can see, just a yellow lemon tree"</div>
+        <div class="lyric" id="lyric15"> "I'm turning my head up and down"</div>
+        <div class="lyric" id="lyric16"> "I'm turning, turning, turning, turning, turning around"</div>
+        <div class="lyric" id="lyric17"> "And all that I can see, just another lemon tree"</div>
+        <div class="lyric" id="lyric18"> "I wonder how"</div>
+        <div class="lyric" id="lyric19"> "I wonder why"</div>
+        <div class="lyric" id="lyric20"> "Yesterday you told me 'bout the blue blue sky"</div>
+        <div class="lyric" id="lyric21"> "And all that I can see, just a yellow lemon tree"</div>
+        <div class="lyric" id="lyric22"> "I'm turning my head up and down"</div>
+        <div class="lyric" id="lyric23"> "I'm turning, turning, turning, turning, turning around"</div>
+        <div class="lyric" id="lyric24"> "And all that I can see, just another lemon tree"</div>
+        <div class="lyric" id="lyric25"> "I wonder how"</div>
+        <div class="lyric" id="lyric26"> "I wonder why"</div>
+        <div class="lyric" id="lyric27"> "Yesterday you told me 'bout the blue blue sky"</div>
+        <div class="lyric" id="lyric28"> "And all that I can see, just a yellow lemon tree"</div>
+        <div class="lyric" id="lyric29"> "The End"</div>
+        <div class="lyric" id="lyric30"> "=The End"</div>
+       
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+    <audio id="audioPlayer" class="audio-player" controls>
+        <source src="video/Gustixa - Lemon Tree (Lyrics & Terjemahan Indonesia).mp4" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script>
+        const lyrics = [
+            { time: 1, text: "I turn myself up and down" },
+            { time: 3, text: "I'm turning, turning, turning, turning, turning around" },
+            { time: 7, text: "And all that I can see, just another lemon tree" },
+            { time: 15, text: "I wonder how" },
+            { time: 17, text: "I wonder why" },
+            { time: 20, text: "Yesterday you told me 'bout the blue blue sky" },
+            { time: 23, text: "And all that I can see, just a yellow lemon tree" },
+            { time: 31, text: "I'm turning my head up and down" },
+            { time: 35, text: "I'm turning, turning, turning, turning, turning around" },
+            { time: 39, text: "And all that I can see, just another lemon tree" },
+            { time: 47, text: "I wonder how" },
+            { time: 49, text: "I wonder why" },
+            { time: 51, text: "Yesterday you told me 'bout the blue blue sky" },
+            { time: 54, text: "And all that I can see, just a yellow lemon tree" },
+            { time: 62, text: "I'm turning my head up and down" },
+            { time: 66, text: "I'm turning, turning, turning, turning, turning around" },
+            { time: 70, text: "And all that I can see, just another lemon tree" },
+            { time: 78, text: "I wonder how" },
+            { time: 80, text: "I wonder why" },
+            { time: 82, text: "Yesterday you told me 'bout the blue blue sky" },
+            { time: 86, text: "And all that I can see, just a yellow lemon tree" },
+            { time: 94, text: "I'm turning my head up and down" },
+            { time: 98, text: "I'm turning, turning, turning, turning, turning around" },
+            { time: 101, text: "And all that I can see, just another lemon tree" },
+            { time: 110, text: "I wonder how" },
+            { time: 112, text: "I wonder why" },
+            { time: 114, text: "Yesterday you told me 'bout the blue blue sky" },
+            { time: 118, text: "And all that I can see, just a yellow lemon tree" },
+            { time: 118, text: "The End" },
+            { time: 118, text: "The End" },
+          
+
+
+
+        ];
+
+        const lyricsContainer = document.getElementById('lyricsContainer');
+        const audioPlayer = document.getElementById('audioPlayer');
+
+        let currentLyricIndex = 0;
+        let cycleCount = 0;
+
+        // Function to show the lyrics
+        function displayLyric(index) {
+            if (index < lyrics.length) {
+                const lyricElement = document.getElementById('lyric' + (index + 1));
+                lyricElement.style.opacity = 1;
+
+                // Hide the lyric after 5 seconds (5000ms)
+                setTimeout(() => {
+                    lyricElement.style.opacity = 0;
+                }, 5000); // 5 seconds
+            }
+        }
+
+        // Sync lyrics with the song
+        function syncLyrics() {
+            const currentTime = audioPlayer.currentTime;
+
+            // Check if the current time matches the lyric time
+            if (currentLyricIndex < lyrics.length && currentTime >= lyrics[currentLyricIndex].time) {
+                displayLyric(currentLyricIndex);
+                currentLyricIndex++;
+            }
+
+            // Reset to the beginning after reaching halfway
+            if (currentLyricIndex >= lyrics.length && cycleCount < 1) {
+                cycleCount++;
+                currentLyricIndex = 0;  // Reset the index
+            }
+        }
+
+        // Add event listener for the audio player
+        audioPlayer.addEventListener('play', function () {
+            setInterval(syncLyrics, 100);
+        });
+    </script>
+</body>
+</html>

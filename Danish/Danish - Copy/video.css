@@ -1,0 +1,44 @@
+body {
+background-color: aquamarine;
+
+
+
+}
+#teks{
+    border: solid   ;
+    padding: 15px;
+    background-color: rgba(255, 255, 255, 0.548);
+}
+.topnav{
+    overflow: hidden;
+    color: white;
+    background-color: black;
+    text-align: center;
+    
+    
+    }
+    
+    .topnav a {
+    
+    float: center ;
+    color :white ;
+    
+    padding: 20px 20px;
+    text-decoration: none;
+    font-size: 17px;
+    }
+    
+    .topnav a:hover {
+    
+    color: black;
+    background-color: white;
+    
+    
+    
+    
+    }
+    .topnav a.active{
+    color: white;
+    background-color: green;
+    
+    }

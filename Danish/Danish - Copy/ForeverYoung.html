@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forever Young Lyrics</title>
+    
+    <style>
+        body {
+            background-color: #1d1f21;
+            color: #fff;
+            font-family: 'Arial', sans-serif;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        .lyrics-container {
+            position: absolute;
+            top: 20%;  /* Start a bit lower */
+            left: 50%;
+            transform: translateX(-50%);
+            font-size: 24px;
+            line-height: 1.5;
+            max-width: 80%;
+            opacity: 1;
+            text-align: center;
+        }
+
+        .lyric {
+            opacity: 0;
+            transition: opacity 1s ease-in-out;
+            margin-bottom: 20px; /* Adds space between the lyrics */
+        }
+
+        .audio-player {
+            position: fixed;
+            bottom: 20px;
+            width: 80%;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Cyberpunk Button */
+        .cyberpunk-button {
+            background: linear-gradient(45deg, #ff00ff, #00ffff);
+            color: #fff;
+            font-size: 1.5rem;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(255, 0, 255, 0.8), 0 0 30px rgba(0, 255, 255, 0.8);
+            cursor: pointer;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease-in-out;
+            text-decoration: none;
+        }
+
+        /* Hover and Active Effects for the Button */
+        .cyberpunk-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 0 25px rgba(255, 0, 255, 1), 0 0 50px rgba(0, 255, 255, 1);
+        }
+
+        .cyberpunk-button:active {
+            transform: scale(0.95);
+        }
+
+    </style>
+</head>
+<body>
+    
+    <h1>Forever Young Lyrics</h1>
+    <center><a href="Music.html" class="cyberpunk-button" target="_blank" style="position: absolute; left: 10px; top: 10px;">Go back</a></center>
+    <center><h2>Song by Alphaville</h2></center>
+    <div class="lyrics-container" id="lyricsContainer">
+        <div class="lyric" id="lyric1">Let's dance in style, let's dance for a while</div>
+        <div class="lyric" id="lyric2">Heaven can wait, we're only watching the skies</div>
+        <div class="lyric" id="lyric3">Hoping for the best but expecting the worst</div>
+        <div class="lyric" id="lyric4">Are you gonna drop the bomb or not?</div>
+        <div class="lyric" id="lyric5">Let us die young or let us live forever</div>
+        <div class="lyric" id="lyric6">We don't have the power but we never say never</div>
+        <div class="lyric" id="lyric7">Sitting in a sandpit, life is a short trip</div>
+        <div class="lyric" id="lyric8">The music's for the sad men</div>
+        <div class="lyric" id="lyric9">Can you imagine when this race is won</div>
+        <div class="lyric" id="lyric10">Turn our golden faces into the sun</div>
+        <div class="lyric" id="lyric11">Praising our leaders, we're getting in tune</div>
+        <div class="lyric" id="lyric12">The music's played by the, the mad man</div>
+        <div class="lyric" id="lyric13">Forever young</div>
+        <div class="lyric" id="lyric14">I want to be forever young</div>
+        <div class="lyric" id="lyric15">Do you really want to live forever?</div>
+        <div class="lyric" id="lyric16">Forever, and ever</div>
+        <div class="lyric" id="lyric17">Forever young</div>
+        <div class="lyric" id="lyric18">I want to be forever young</div>
+        <div class="lyric" id="lyric19">Do you really want to live forever?</div>
+        <div class="lyric" id="lyric20">Forever young</div>
+        <div class="lyric" id="lyric21">Some are like water, some are like the heat</div>
+        <div class="lyric" id="lyric22">Some are a melody and some are the beat</div>
+        <div class="lyric" id="lyric23">Sooner or later, they all will be gone</div>
+        <div class="lyric" id="lyric24">Why don't they stay young?</div>
+        <div class="lyric" id="lyric25">It's so hard to get old without a cause</div>
+        <div class="lyric" id="lyric26">I don't want to perish like a fading horse</div>
+        <div class="lyric" id="lyric27">Youth's like diamonds in the sun</div>
+        <div class="lyric" id="lyric28">And diamonds are forever</div>
+        <div class="lyric" id="lyric29">So many adventures couldn't happen today</div>
+        <div class="lyric" id="lyric30">So many songs we forgot to play</div>
+        <div class="lyric" id="lyric31">So many dreams swinging out of the blue</div>
+        <div class="lyric" id="lyric32">We'll let 'em come true</div>
+        <div class="lyric" id="lyric33">Forever young</div>
+        <div class="lyric" id="lyric34">I want to be forever young</div>
+        <div class="lyric" id="lyric35">Do you really want to live forever?</div>
+        <div class="lyric" id="lyric36">Forever, and ever</div>
+        <div class="lyric" id="lyric37">Forever young</div>
+        <div class="lyric" id="lyric38">I want to be forever young</div>
+        <div class="lyric" id="lyric39">Do you really want to live forever?</div>
+        <div class="lyric" id="lyric40">Forever, and ever</div>
+        <div class="lyric" id="lyric41">Forever young</div>
+        <div class="lyric" id="lyric42">I wanna be forever young</div>
+        <div class="lyric" id="lyric43">Do you really want to live forever? (Forever)</div>
+        <div class="lyric" id="lyric44">Intrusmental</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+    </div>
+
+    <audio id="audioPlayer" class="audio-player" controls>
+        <source src="video/Alphaville - Forever Young ( Video Lyrics ).mp4" type="audio/mp3">
+        Your browser does not support the audio element.
+    </audio>
+
+    <script>
+        const lyrics = [
+            { time: 16, text: "Let's dance in style, let's dance for a while" },
+            { time: 19, text: "Heaven can wait, we're only watching the skies" },
+            { time: 22, text: "Hoping for the best but expecting the worst" },
+            { time: 25, text: "Are you gonna drop the bomb or not?" },
+            { time: 29, text: "Let us die young or let us live forever" },
+            { time: 33, text: "We don't have the power but we never say never" },
+            { time: 36, text: "Sitting in a sandpit, life is a short trip" },
+            { time: 39, text: "The music's for the sad men" },
+            { time: 43, text: "Can you imagine when this race is won" },
+            { time: 46, text: "Turn our golden faces into the sun" },
+            { time: 51, text: "Praising our leaders, we're getting in tune" },
+            { time: 54, text: "The music's played by the, the mad man" },
+            { time: 57, text: "Forever young" },
+            { time: 59, text: "I want to be forever young" },
+            { time: 64, text: "Do you really want to live forever?" },
+            { time: 67, text: "Forever, and ever" },
+            { time: 72, text: "Forever young" },
+            { time: 74, text: "I want to be forever young" },
+            { time: 78, text: "Do you really want to live forever?" },
+            { time: 84, text: "Forever young" },
+            { time: 89, text: "Some are like water, some are like the heat" },
+            { time: 92, text: "Some are a melody and some are the beat" },
+            { time: 96, text: "Sooner or later, they all will be gone" },
+            { time: 99, text: "Why don't they stay young?" },
+            { time: 102, text: "It's so hard to get old without a cause" },
+            { time: 106, text: "I don't want to perish like a fading horse" },
+            { time: 111, text: "Youth's like diamonds in the sun" },
+            { time: 113, text: "And diamonds are forever" },
+            { time: 117, text: "So many adventures couldn't happen today" },
+            { time: 120, text: "So many songs we forgot to play" },
+            { time: 124, text: "So many dreams swinging out of the blue" },
+            { time: 127, text: "We'll let 'em come true" },
+            { time: 131, text: "Forever young" },
+            { time: 134, text: "I want to be forever young" },
+            { time: 138, text: "Do you really want to live forever?" },
+            { time: 141, text: "Forever, and ever" },
+            { time: 145, text: "Forever young" },
+            { time: 147, text: "I want to be forever young" },
+            { time: 151, text: "Do you really want to live forever?" },
+            { time: 154, text: "Forever, and ever" },
+            { time: 157, text: "Forever young" },
+            { time: 160, text: "I wanna be forever young" },
+            { time: 165, text: "Do you really want to live forever? (young)" },
+            { time: 169, text: "Intrusmental"}
+
+
+
+
+
+
+
+
+        ];
+
+        const lyricsContainer = document.getElementById('lyricsContainer');
+        const audioPlayer = document.getElementById('audioPlayer');
+
+        let currentLyricIndex = 0;
+        let cycleCount = 0;
+
+        // Function to show the lyrics
+        function displayLyric(index) {
+            if (index < lyrics.length) {
+                const lyricElement = document.getElementById('lyric' + (index + 1));
+                lyricElement.style.opacity = 1;
+
+                // Hide the lyric after 5 seconds (5000ms)
+                setTimeout(() => {
+                    lyricElement.style.opacity = 0;
+                }, 5000); // 5 seconds
+            }
+        }
+
+        // Sync lyrics with the song
+        function syncLyrics() {
+            const currentTime = audioPlayer.currentTime;
+
+            // Check if the current time matches the lyric time
+            if (currentLyricIndex < lyrics.length && currentTime >= lyrics[currentLyricIndex].time) {
+                displayLyric(currentLyricIndex);
+                currentLyricIndex++;
+            }
+
+            // Reset to the beginning after reaching halfway
+            if (currentLyricIndex >= lyrics.length && cycleCount < 1) {
+                cycleCount++;
+                currentLyricIndex = 0;  // Reset the index
+            }
+        }
+
+        // Add event listener for the audio player
+        audioPlayer.addEventListener('play', function () {
+            setInterval(syncLyrics, 100);
+        });
+    </script>
+</body>
+</html>

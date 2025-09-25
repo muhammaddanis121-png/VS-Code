@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Playlist</title>
+    <style>
+        body {
+            margin: 0;                                                                 
+            background: linear-gradient(130deg, #0d1b2a, #1b263b, #415a77);
+            overflow: hidden;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            position: relative;
+            font-family: 'Orbitron', sans-serif;
+            color: white; /* Set default text color to white */
+        }
+
+        h1 {
+            font-size: 3rem;
+            color: white; /* Changed color to white */
+            text-shadow: 0 0 20px #ff00ff, 0 0 40px #ff00ff;
+            position: absolute;
+            top: 20%;
+            z-index: 1;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+            width: 60%;
+            max-width: 600px;
+            margin-top: 20px;
+            z-index: 1;
+            position: absolute;
+            top: 40%;
+        }
+
+        li {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            box-shadow: 0 0 10px #ff00ff, 0 0 30px #00ffff;
+        }
+
+        li:hover {
+            transform: scale(1.05);
+            transition: 0.3s;
+        }
+
+        .song-title {
+            font-size: 1.2rem;
+            color: white; /* Ensures song title text is white */
+        }
+
+        .artist {
+            color: white; /* Ensures artist name text is white */
+            font-size: 1rem;
+        }
+
+        /* Bintang Jatuh */
+        .stars {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .star {
+            position: absolute;
+            top: -5%;
+            background: #ffffff;
+            width: 3px;
+            height: 3px;
+            border-radius: 50%;
+            opacity: 0.8;
+            animation: fall 5s linear infinite;
+        }
+
+        @keyframes fall {
+            0% {
+                transform: translateY(0) translateX(0);
+                opacity: 1;
+            }
+            100% {
+                transform: translateY(110vh) translateX(-20px);
+                opacity: 0;
+            }
+        }
+
+        /* Partikel Dinamis */
+        .particles {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+            z-index: 0;
+        }
+
+        .particle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: 50%;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.9);
+            animation: moveParticle 8s linear infinite;
+        }
+
+        @keyframes moveParticle {
+            from {
+                transform: translateY(-100%) translateX(0);
+            }
+            to {
+                transform: translateY(100%) translateX(-20%);
+            }
+        }
+        button {
+        font-size: 20px;
+        border-radius: 5px;
+        padding: 20px 20px;
+        background-color: aliceblue;
+        color: black;
+        }
+    </style>
+</head>
+<body>
+    <!-- Bintang Jatuh -->
+    <div class="stars">
+        <div class="star" style="left: 10%; animation-duration: 3s; animation-delay: 0s;"></div>
+        <div class="star" style="left: 20%; animation-duration: 4s; animation-delay: 1s;"></div>
+        <div class="star" style="left: 30%; animation-duration: 5s; animation-delay: 2s;"></div>
+        <div class="star" style="left: 40%; animation-duration: 3.5s; animation-delay: 0.5s;"></div>
+        <div class="star" style="left: 50%; animation-duration: 4.5s; animation-delay: 1.5s;"></div>
+        <div class="star" style="left: 60%; animation-duration: 3.2s; animation-delay: 0.3s;"></div>
+        <div class="star" style="left: 70%; animation-duration: 4.8s; animation-delay: 2s;"></div>
+        <div class="star" style="left: 80%; animation-duration: 5.5s; animation-delay: 1s;"></div>
+        <div class="star" style="left: 90%; animation-duration: 3.7s; animation-delay: 0.8s;"></div>
+    </div>
+
+    <!-- Partikel dinamis -->
+    <div class="particles">
+        <div class="particle" style="left: 5%; top: 10%; animation-duration: 3s;"></div>
+        <div class="particle" style="left: 15%; top: 20%; animation-duration: 4s;"></div>
+        <div class="particle" style="left: 25%; top: 30%; animation-duration: 3.5s;"></div>
+        <div class="particle" style="left: 35%; top: 40%; animation-duration: 4.5s;"></div>
+        <div class="particle" style="left: 45%; top: 50%; animation-duration: 4s;"></div>
+        <div class="particle" style="left: 55%; top: 60%; animation-duration: 3s;"></div>
+        <div class="particle" style="left: 65%; top: 70%; animation-duration: 4s;"></div>
+        <div class="particle" style="left: 75%; top: 80%; animation-duration: 5s;"></div>
+        <div class="particle" style="left: 85%; top: 90%; animation-duration: 3.5s;"></div>
+    </div>
+
+    <!-- Playlist -->
+    <h1>My Playlist</h1>
+    <ul>
+        <li><a href="ForeverYoung.html">
+            <span class="song-title">Forever Young</span>
+            </a><span class="artist">Alphaville</span>
+        
+        </li>
+        <li><a href="Est-ce que tu m'aimes.html">
+            <span class="song-title">Est-ce que tu m'aimes</span>
+            </a><span class="artist">Maître Gims</span>
+        </li>
+        <li><a href="LemonTree.html">
+            <span class="song-title">Lemon Tree</span>
+            </a><span class="artist">Gustixa</span>
+        </li>
+        <br>
+        <center><a href="index.html"><button>Back</button></a></center>
+    </ul>
+</body>
+</html>

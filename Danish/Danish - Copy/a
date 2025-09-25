@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Link</title>
+    <style>
+.topnav{
+overflow: hidden;
+color: white;
+background-color: black;
+text-align: center;
+padding: 15px
+
+}
+
+.topnav a {
+
+float: center ;
+color :white ;
+
+padding: 20px 20px;
+text-decoration: none;
+font-size: 17px;
+}
+
+.topnav a:hover {
+
+color: black;
+background-color: white;
+
+
+
+
+}
+.topnav a.active{
+color: white;
+background-color: green;
+
+}
+        
+        .container {
+            max-width: 500px;
+            width: 90%;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        
+        .link-box {
+            background-color: white;
+            padding: 15px;
+            border-radius: 5px;
+            text-align: center;
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+        }
+        
+        .container:hover {
+            transform: translateY(-3px);
+            background-color: #eee;
+        }
+    </style>
+</head>
+<body>
+    <div class="topnav">
+        <a href="index.html">Home</a>
+        <a href="video.html">Proplayer Fav</a>
+        <a href="game.html">Game Favorit</a>
+        <a href="Music.html">Music Favorit</a>
+        <a class="active" href="#">Social Links</a>
+    </div>
+    
+    <div class="container">
+    <center><h3>My Social Links</h3>
+    <strong><p>FaceBook :</strong><a href="https://www.facebook.com/campaign/landing.php?&campaign_id=1654852700&extra_1=s%7Cc%7C513502792559%7Ce%7Cfacebook%27%7C&placement=&creative=513502792559&keyword=facebook%27&partner_id=googlesem&extra_2=campaignid%3D1654852700%26adgroupid%3D63261959413%26matchtype%3De%26network%3Dg%26source%3Dnotmobile%26search_or_content%3Ds%26device%3Dc%26devicemodel%3D%26adposition%3D%26target%3D%26targetid%3Dkwd-362360550869%26loc_physical_ms%3D9121352%26loc_interest_ms%3D%26feeditemid%3D%26param1%3D%26param2%3D&gad_source=1&gclid=Cj0KCQjw4cS-BhDGARIsABg4_J0Ga07v0VWioQvg51TKaJNvCMo0zRKcQ9cmTw3XpTE_bAx5wEMXWnYaAnP_EALw_wcB"></a></p></strong>
+    <strong><p>Youtube :</strong><a href="https://youtube.com/@danisharcade?si=3kV3KohuWJNQfsgq"></a></p>
+     <a href="https://wa.me/085695864778"><strong><P>No WA :</strong></a></P></center></div>
+
+</body>
+</html>
